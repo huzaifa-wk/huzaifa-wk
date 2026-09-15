@@ -1,8 +1,9 @@
-![MasterHead]("C:\Users\codez\OneDrive\Desktop\huzaifa_cybersecurity_soc_blue_team.gif")
 
 # Hi 👋, I'm Huzaifa Waheed Khan
 
 ### Software Engineering Student | Cybersecurity Enthusiast | SOC Analyst Aspirant | AI & Security Automation
+
+![MasterHead](asset/huzaifa_cybersecurity_soc_blue_team.gif)
 
 ---
 
@@ -243,7 +244,7 @@ My repositories contain practical work related to:
 
 ## 📫 Let's Connect
 
-* 🔗 **LinkedIn:** Add your LinkedIn profile here
+* 🔗 **LinkedIn:** `https://www.linkedin.com/in/huzaifa-waheed-khan`
 * 🐙 **GitHub:** `https://github.com/huzaifa-wk`
 
 ---
@@ -254,10 +255,3 @@ My repositories contain practical work related to:
 
 ---
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=huzaifa-wk\&show_icons=true\&theme=default)
-
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=huzaifa-wk\&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=huzaifa-wk\&layout=compact)
