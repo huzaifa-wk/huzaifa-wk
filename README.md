@@ -1,257 +1,47 @@
-
 # Hi 👋, I'm Huzaifa Waheed Khan
 
-### Software Engineering Student | Cybersecurity Enthusiast | SOC Analyst Aspirant | AI & Security Automation
+**Aspiring SOC Analyst** · Software Engineering student at UET Abbottabad · Pakistan
 
-![MasterHead](asset/huzaifa_cybersecurity_soc_blue_team.gif)
+![Security operations banner](asset/huzaifa_cybersecurity_soc_blue_team.gif)
 
----
+[Portfolio](https://huzaifa-wk.github.io) · [LinkedIn](https://www.linkedin.com/in/huzaifa-waheed-khan/) · [Email](mailto:sehuzaifa24@gmail.com)
 
-## 🧠 About Me
+I build and document hands-on security projects, with a focus on alert triage, SIEM monitoring and evidence-based analysis. I'm looking for SOC and cybersecurity internship or entry-level opportunities.
 
-I am a **Software Engineering student** with a strong interest in **Cybersecurity, SOC Operations, Threat Detection, and Security Automation**. I enjoy building practical projects that combine software development with cybersecurity concepts.
+## 🚀 Featured projects
 
-My current learning and project work focuses on understanding how security monitoring systems detect, analyze, and respond to suspicious activities.
+| Project | What it does |
+|---|---|
+| [**AI-SOC Assistant v4.8**](https://github.com/huzaifa-wk/AI-SOC-Assistant) | Turns Wazuh alerts into risk-scored, classified incident reports with AI-assisted analysis. |
+| [**Wazuh SOC Lab**](https://github.com/huzaifa-wk/Wazuh-SOC-Lab) | SIEM monitoring of SSH authentication and file integrity alerts, mapped to MITRE ATT&CK. |
+| [**Mediroza Hospital Assessment**](https://github.com/huzaifa-wk/Mediroza-Hospital-Penetration-Testing) | NetworkWalks internship project: non-invasive web reconnaissance and configuration review. |
 
-I am particularly interested in developing my skills toward a career as a **SOC Analyst**, with a long-term goal of progressing into advanced blue-team, threat-hunting, and security leadership roles.
+**AI-SOC pipeline**
 
-### I'm passionate about:
+`Wazuh alert → Parser → Formatter → Threat intelligence → Risk engine → Classification → Evidence assessment → AI analysis → Report`
 
-* 🛡️ Cybersecurity and defensive security
-* 🔎 Security Monitoring and SOC Operations
-* 🚨 Threat Detection and Incident Analysis
-* 🖥️ Windows and Linux Security
-* 📊 SIEM and Security Log Analysis
-* 🤖 AI-assisted Cybersecurity
-* 🌐 Networking and Network Security
-* ⚙️ Building practical security tools and automation
+It keeps confirmed facts separate from assumptions and avoids unsupported compromise claims.
 
----
+## 🧰 Toolbox
 
-## 🎯 Current Focus
+- **Security:** SOC operations, SIEM, log analysis, threat intelligence, incident response fundamentals, MITRE ATT&CK
+- **Tools:** Wazuh, Kali Linux, Wireshark, Cisco Packet Tracer, VirtualBox
+- **Programming:** Python, Java, C/C++, SQL
+- **Engineering:** Git, Maven, JUnit, VS Code, NetBeans
 
-### 🛡️ Cybersecurity & SOC
+## 🌐 Other practical work
 
-* SOC Analyst workflows
-* Security alert triage
-* Incident classification
-* Threat detection
-* Security monitoring
-* Windows Event Logs
-* SIEM concepts
-* Wazuh
-* MITRE ATT&CK
-* Cyber Kill Chain
-* Defense in Depth
-* Threat Intelligence
+- **Networking labs:** VLANs, router-on-a-stick, trunking, port security, WPA2-PSK and Syslog in Cisco Packet Tracer
+- **Software construction:** Java projects with unit testing, method specifications and immutability
 
-### 🔎 Blue Team & Threat Hunting
+## 🎓 Education and training
 
-* Log analysis
-* IOC investigation
-* Alert investigation
-* False-positive analysis
-* Evidence-based security analysis
-* Threat hunting
-* Incident response fundamentals
+- **UET Abbottabad:** Software Engineering, October 2024 – August 2028 (expected)
+- Google Cybersecurity Certificate, IBM certificate, NITSEP Cybersecurity Certificate
+- NetworkWalks Cybersecurity Internship (batch B084)
 
-### 🤖 AI in Cybersecurity
+## 🎯 Currently learning
 
-I am also exploring how AI can assist security analysts by automating repetitive analysis and helping organize security evidence.
+Threat detection, incident response and threat hunting, working toward a SOC Analyst L1 role.
 
-One of my ongoing projects is an **AI-SOC Assistant** designed around an alert-analysis workflow:
-
-```text
-Wazuh Alert
-     ↓
-Alert Parser
-     ↓
-Alert Formatter
-     ↓
-Threat Intelligence
-     ↓
-Risk Engine
-     ↓
-Incident Classification
-     ↓
-Evidence Assessment
-     ↓
-AI SOC Analysis
-     ↓
-Incident Report
-```
-
-The main goal is to keep security analysis **evidence-based**, distinguish confirmed facts from assumptions, and avoid unsupported compromise claims.
-
----
-
-## 🧰 Technical Toolbox
-
-### Programming Languages
-
-`Python` `Java` `C/C++` `SQL`
-
-### Cybersecurity
-
-`SOC Operations` `SIEM` `Threat Detection` `Incident Response`
-`Threat Intelligence` `Log Analysis` `Threat Hunting`
-`MITRE ATT&CK` `Cyber Kill Chain` `Defense in Depth`
-
-### Security Tools & Platforms
-
-`Wazuh` `Wireshark` `Cisco Packet Tracer` `Linux` `Kali Linux`
-
-### Software Engineering
-
-`Java` `Maven` `JUnit` `Git` `GitHub`
-`Object-Oriented Programming` `Software Construction`
-`Unit Testing` `Method Specifications`
-
-### AI & Security Automation
-
-`Python` `Google Gemini API` `AI Agents`
-`LLM Applications` `Security Automation` `AI-Assisted SOC Analysis`
-
-### Development Tools
-
-`VS Code` `NetBeans` `Atmel Studio` `Proteus`
-`Git` `GitHub` `Linux` `Windows`
-
----
-
-## 🚀 Key Projects
-
-### 🛡️ AI-SOC Assistant
-
-An AI-assisted SOC analysis project designed to process security alerts and produce structured, evidence-based analysis.
-
-**Workflow:**
-
-```text
-Wazuh Alert → Parser → Formatter → Threat Intelligence
-→ Risk Engine → Classification → Evidence Assessment
-→ AI Analysis → Incident Report
-```
-
-**Focus Areas:**
-
-`SOC Automation` `Wazuh` `SIEM` `Threat Intelligence`
-`Risk Assessment` `Incident Classification` `Evidence-Based Analysis`
-
----
-
-### 🔐 Wazuh Security Monitoring Lab
-
-Hands-on security monitoring environment using **Wazuh** and Linux virtual machines.
-
-**Focus Areas:**
-
-`SIEM` `Security Monitoring` `Log Analysis`
-`Alert Detection` `Windows/Linux Security` `SOC Operations`
-
----
-
-### 🌐 Network Security & Cisco Packet Tracer
-
-Practical networking and security labs involving:
-
-* VLANs
-* Router-on-a-Stick
-* Trunking
-* Port Security
-* Wireless Security
-* WPA2-PSK
-* Syslog
-* Network segmentation
-
-**Focus Areas:**
-
-`Networking` `Network Security` `VLANs` `Cisco Packet Tracer`
-
----
-
-### ☕ Software Construction Projects
-
-Java-based software construction projects involving:
-
-* Object-oriented programming
-* Unit testing
-* JUnit
-* Maven
-* Method specifications
-* Preconditions and postconditions
-* Mutation contracts
-* Immutability
-* Behavioral equivalence
-
----
-
-## 📚 Current Learning Path
-
-```text
-Software Engineering
-        ↓
-Networking Fundamentals
-        ↓
-Linux & Windows Security
-        ↓
-SOC Fundamentals
-        ↓
-SIEM & Log Analysis
-        ↓
-Threat Detection
-        ↓
-Incident Response
-        ↓
-Threat Hunting
-        ↓
-Advanced Blue Team
-```
-
-My current goal is to strengthen my practical skills through hands-on labs, security projects, and real-world investigation scenarios.
-
----
-
-## 🏆 Areas I Want to Develop
-
-* SOC Analyst L1
-* SOC Analyst L2
-* Threat Detection
-* Incident Response
-* Threat Hunting
-* Security Automation
-* Detection Engineering
-* Blue Team Operations
-* Security Engineering
-
----
-
-## 📌 Featured Work
-
-### 🔗 GitHub
-
-My repositories contain practical work related to:
-
-* Cybersecurity
-* SOC analysis
-* Software Engineering
-* Java
-* Networking
-* Security automation
-* Academic projects
-
----
-
-## 📫 Let's Connect
-
-* 🔗 **LinkedIn:** `https://www.linkedin.com/in/huzaifa-waheed-khan`
-* 🐙 **GitHub:** `https://github.com/huzaifa-wk`
-
----
-
-## ⚡ Philosophy
-
-> **Learn the fundamentals. Build practical projects. Analyze evidence. Keep improving.**
-
----
-
+> Learn the fundamentals. Build practical projects. Analyze evidence. Keep improving.
